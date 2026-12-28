@@ -21,15 +21,15 @@
 
 ## 구성
 
-- `index.html` HTML, CSS, JavaScript (Canvas)
+- `index.html` 화면과 스타일, `app.js` 동작(Canvas)
 - `404.html` 없는 주소로 들어왔을 때 화면
 - `assets/` 배경, 집 로고, 파비콘, 공유 이미지, 글꼴
-- `assets/face/` 얼굴 위치를 찾는 MediaPipe Face Detection (Apache 2.0, 촬영 화면에서만 내려받음)
+- `assets/face/` 얼굴 위치를 찾는 MediaPipe Face Detection (Apache 2.0), `backup/`은 안 되는 기기용 예비 도구 face-api (MIT)
 - `assets/licenses/` 글꼴(SIL OFL 1.1)과 MediaPipe 라이선스
 
 ## 글꼴
 
-Instrument Serif, Pinyon Script, Gowun Batang, Pretendard, Cormorant Garamond, x10y12pxDenkiChipHangul
+Instrument Serif, Pinyon Script, Gowun Batang, Pretendard, Bodoni Moda, Shrikhand, Boldonse, Unbounded, Climate Crisis, x10y12pxDenkiChipHangul
 
 ## 확인한 것
 
@@ -48,4 +48,5 @@ Instrument Serif, Pinyon Script, Gowun Batang, Pretendard, Cormorant Garamond, x
 - [기능 설명](docs/features.md)
 - [개발 기록](docs/history.md)
 - [배포 방법](docs/deploy.md)
+- [보안 점검표](docs/security.md)
 - [수정 작업용 스킬](.claude/skills/photo-booth/SKILL.md)
